@@ -24,7 +24,7 @@ namespace emlakci
             Color btnAdminColor = Color.FromArgb(46, 204, 113); // Yeşil
             Color btnUserColor = Color.FromArgb(52, 152, 219);  // Mavi
 
-            this.Text = "Acar Gayrimenkul - Ana Menü";
+            this.Text = "Emlakçı - Ana Menü";
             this.Size = new Size(400, 300);
             this.StartPosition = FormStartPosition.CenterScreen;
             this.FormBorderStyle = FormBorderStyle.FixedSingle;
@@ -33,7 +33,7 @@ namespace emlakci
             this.Font = new Font("Segoe UI", 10F, FontStyle.Regular);
 
             lblBaslik = new Label();
-            lblBaslik.Text = "Acar Gayrimenkul";
+            lblBaslik.Text = "Emlakçı";
             lblBaslik.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
             lblBaslik.ForeColor = Color.White;
             lblBaslik.AutoSize = true;
