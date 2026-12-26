@@ -1,6 +1,6 @@
-# Acar Real Estate — Desktop Management System
+# Emlakçı — Real Estate Desktop Management System
 
-A full-featured **C# Windows Forms (.NET Framework 4.8) & SQLite** desktop application built for real estate agencies (*Acar Gayrimenkul*) to manage property listings, districts/neighborhoods, photo galleries, and database backups.
+A full-featured **C# Windows Forms (.NET Framework 4.8) & SQLite** desktop application built for real estate agencies to manage property listings, districts/neighborhoods, photo galleries, and database backups.
 
 ---
 
@@ -39,4 +39,4 @@ A full-featured **C# Windows Forms (.NET Framework 4.8) & SQLite** desktop appli
 ---
 
 ### Türkçe
-**Acar Gayrimenkul** için C# WinForms ve SQLite ile geliştirilmiş masaüstü emlak yönetim uygulamasıdır. Yönetici/kullanıcı panelleri, çoklu fotoğraf galerisi, gelişmiş özellik filtreleme, ilçe/mahalle yönetimi ve veritabanı yedekleme özelliklerini içerir.
+C# WinForms ve SQLite ile geliştirilmiş **Emlakçı** masaüstü emlak yönetim uygulamasıdır. Yönetici/kullanıcı panelleri, çoklu fotoğraf galerisi, gelişmiş özellik filtreleme, ilçe/mahalle yönetimi ve veritabanı yedekleme özelliklerini içerir.
